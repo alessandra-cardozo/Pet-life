@@ -1,0 +1,249 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+body {
+    color: #263138;
+}
+header {
+    background-color: #ff9a6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 80px;
+}
+header nav a {
+    color: #ffff;
+    font-weight: 600;
+    padding: 32px;
+    text-decoration: none;
+}
+header nav a:hover{
+    color: #263138;
+}
+#inicio {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 80px 128px 80px;
+    position: relative;
+}
+h1 , h2 {
+    font-weight: 600;
+    font-size: 32px;
+    margin-bottom: 32px;
+}
+.P {
+    line-height: 150%;
+    margin-bottom: 32px;
+}
+.button {
+    background-color: #ff725e;
+    padding: 16px 32px ;
+    transition: background 0.2s;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #ffff;
+}
+.button-transparent {
+    background-color: transparent;
+    padding: 16px 32px;
+    transition: background 0.2s;
+    border-radius: 25px;
+    text-underline-offset: 4px;
+    color: #ff725e;
+}
+.button:hover{
+    background-color: transparent;
+    text-decoration-line: underline ;
+    color: #ff725e;
+}
+.button-transparent:hover {
+    background-color: #ff725e;
+    text-decoration: none;
+    color: #ffff;
+}
+.absolute {
+    position:absolute;
+    bottom:0;
+    left:0;
+    width: 100%;
+    z-index: -3;
+}
+#clinica ,
+#duvidas {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    padding: 64px 80px;
+}
+#clinica li {
+    margin-bottom: 16px;
+    margin-left: 32px;
+}
+#farmacia {
+    padding: 64px 80px;
+    text-align: center;
+}
+#farmacia img  {
+    margin: 64px auto;
+}
+#farmacia .paragrafo {
+    max-width: 950px;
+    margin: 0 auto;
+}
+.duvida{
+    position: relative;
+}
+.duvida h3 {
+    border: 2px solid #ff725e;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 24px;
+}
+.duvida img {
+    position: absolute;
+    top: 32px;
+    right: 24px;
+}
+.duvida .P {
+    border-right:1px solid #ff725e;
+    border-bottom: 1px solid #ff725e;
+    border-left: 1px solid #ff725e;
+    border-radius: 0 0 8px 8px;
+    margin-top: -8px;
+    padding: 0 24px;
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: .2s;
+}
+.duvida.ativa .P {
+    height: fit-content;
+    opacity: 1;
+    padding: 24px;
+}
+footer {
+    background-color: rgba(255,152,108,0.25);
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    padding: 64px 80px;
+}
+footer img,
+footer .titulo {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+footer nav a {
+    color: #263138;
+    display: block;
+    transition: background 0.2s;
+    text-decoration: none;
+}
+footer nav a:hover {
+    display: block;
+    text-decoration: none;
+    color: #ff725e;
+}
+footer p a:hover{
+    text-decoration: none;
+    color:#ff725e;
+}
+footer p {
+    margin-bottom: 16px;
+    max-width: 350px;
+}
+footer p a {
+    color: #263138;
+    text-decoration: none;
+}
+#creditos {
+    background-color: #263138;
+    color: #ffff;
+    padding: 24px;
+    text-align: center;
+}
+#creditos a {
+    color: #ff9a6c;
+}
+#creditos a:hover{
+    color: #c71111;
+}
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 24px 40px;
+    text-align: center;
+  }
+  header nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 0;
+  }
+  #inicio {
+    flex-direction: column;
+    padding: 24px 40px;
+    text-align: center;
+  }
+  #inicio img {
+    max-width: 100%;
+    height: auto;
+  }
+  #inicio div {
+    width: 100%;
+  }
+  #clinica,
+  #duvidas {
+    flex-direction: column;
+    padding: 40px;
+    text-align: center;
+  }
+  #clinica img,
+  #duvidas img {
+    max-width: 100%;
+    height: auto;
+  }
+  #clinica div,
+  #duvidas div {
+    width: 100%;
+  }
+  #clinica ul {
+    text-align: left;
+  }
+  .button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 12px auto;
+    text-align: center;
+  }
+  footer {
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+    text-align: center;
+  }
+  footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  footer nav div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  #farmacia {
+    padding: 40px;
+  }
+  #farmacia img {
+    max-width: 100%;
+    height: auto;
+  }
+}
